@@ -25,11 +25,6 @@ def carregar_dados(caminho_arquivo):
     print(type(df))
     print()
 
-    # Mostrar primeiras linhas
-    print("Primeiras 5 transações:")
-    print(df.head())
-    print()
-
     # Informações básicas
     print("Informações gerais:")
     print(df.info())
@@ -53,21 +48,26 @@ def explorar_dados(df):
     # TODO 2: Mostre o shape do DataFrame (linhas, colunas)
     # Dica: print(f"Shape: {df.shape}")
     
-    print("Mostra o shape do DataFrame (linhas, colunas)")
+    print("Mostra o shape do DataFrame (linhas, colunas):")
     print(f"Shape: {df.shape}")
     print()
     
-#     # TODO 3: Mostre os tipos de cada coluna
-#     # Dica: print(df.dtypes)
+    # TODO 3: Mostre os tipos de cada coluna
+    # Dica: print(df.dtypes)
     
-    print("Mostra os tipos de cada coluna")
+    print("Mostra os tipos de cada coluna:")
     print(df.dtypes)
+    print()    
     
-#     # TODO 4: Mostre as 5 primeiras linhas
-#     # Dica: print(df.head())
+    # TODO 4: Mostre as 5 primeiras linhas
+    # Dica: print(df.head())
+
+    # Mostrar primeiras linhas
+    print("Primeiras 5 linhas:")
+    print(df.head())
+    print()    
     
-    
-#     print("=" * 50)
+    print("=" * 50)
 
 
 # def verificar_target(df, coluna_target='respondeu_campanha'):
