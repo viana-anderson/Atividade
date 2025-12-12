@@ -35,24 +35,27 @@ def carregar_dados(caminho_arquivo):
     print(df.info())
 
 
-#    return df
+    return df
 
     
 
-# def explorar_dados(df):
-#     """
-#     Mostra informações básicas sobre o dataset.
+def explorar_dados(df):
+    """
+    Mostra informações básicas sobre o dataset.
     
-#     Args:
-#         df: DataFrame a ser explorado
-#     """
-#     print("=" * 50)
-#     print("EXPLORAÇÃO DOS DADOS")
-#     print("=" * 50)
+    Args:
+        df: DataFrame a ser explorado
+    """
+    print("=" * 50)
+    print("EXPLORAÇÃO DOS DADOS")
+    print("=" * 50)
     
-#     # TODO 2: Mostre o shape do DataFrame (linhas, colunas)
-#     # Dica: print(f"Shape: {df.shape}")
+    # TODO 2: Mostre o shape do DataFrame (linhas, colunas)
+    # Dica: print(f"Shape: {df.shape}")
     
+    print(f"Linhas (transações): {df.shape[0]:,}")
+    print(f"Colunas (características): {df.shape[1]}")
+    print()
     
 #     # TODO 3: Mostre os tipos de cada coluna
 #     # Dica: print(df.dtypes)
