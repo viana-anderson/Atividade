@@ -20,16 +20,6 @@ def carregar_dados(caminho_arquivo):
     
     df = pd.read_csv('../data/clientes_campanha.csv') # Substitua None pelo código correto
 
-    # O que é df?
-    print("Tipo da variável df:")
-    print(type(df))
-    print()
-
-    # Informações básicas
-    print("Informações gerais:")
-    print(df.info())
-
-
     return df
 
     
@@ -84,12 +74,16 @@ def verificar_target(df, coluna_target='respondeu_campanha'):
     # TODO 5: Mostre a contagem de cada valor do target
     # Dica: print(df[coluna_target].value_counts())
     
+    print("Contagem de cada valor do target")
     print(df[coluna_target].value_counts())
+    print()
 
     # TODO 6: Mostre a proporção (percentual) de cada valor
     # Dica: print(df[coluna_target].value_counts(normalize=True))
     
-    
+    print("Proporção (percentual) de cada valor")
+    print(df[coluna_target].value_counts(normalize=True))
+
     print("-" * 30)
 
 
