@@ -53,13 +53,15 @@ def explorar_dados(df):
     # TODO 2: Mostre o shape do DataFrame (linhas, colunas)
     # Dica: print(f"Shape: {df.shape}")
     
-    print(f"Linhas (transações): {df.shape[0]:,}")
-    print(f"Colunas (características): {df.shape[1]}")
+    print("Mostra o shape do DataFrame (linhas, colunas)")
+    print(f"Shape: {df.shape}")
     print()
     
 #     # TODO 3: Mostre os tipos de cada coluna
 #     # Dica: print(df.dtypes)
     
+    print("Mostra os tipos de cada coluna")
+    print(df.dtypes)
     
 #     # TODO 4: Mostre as 5 primeiras linhas
 #     # Dica: print(df.head())
