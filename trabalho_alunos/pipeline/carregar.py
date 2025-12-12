@@ -58,7 +58,7 @@ def explorar_dados(df):
     print("Mostra os tipos de cada coluna:")
     print(df.dtypes)
     print()    
-    
+
     # TODO 4: Mostre as 5 primeiras linhas
     # Dica: print(df.head())
 
@@ -70,26 +70,27 @@ def explorar_dados(df):
     print("=" * 50)
 
 
-# def verificar_target(df, coluna_target='respondeu_campanha'):
-#     """
-#     Verifica a distribuição da variável target.
+def verificar_target(df, coluna_target='respondeu_campanha'):
+    """
+    Verifica a distribuição da variável target.
     
-#     Args:
-#         df: DataFrame
-#         coluna_target: nome da coluna target
-#     """
-#     print("\nDISTRIBUIÇÃO DO TARGET")
-#     print("-" * 30)
+    Args:
+        df: DataFrame
+        coluna_target: nome da coluna target
+    """
+    print("\nDISTRIBUIÇÃO DO TARGET")
+    print("-" * 30)
     
-#     # TODO 5: Mostre a contagem de cada valor do target
-#     # Dica: print(df[coluna_target].value_counts())
+    # TODO 5: Mostre a contagem de cada valor do target
+    # Dica: print(df[coluna_target].value_counts())
+    
+    print(df[coluna_target].value_counts())
+
+    # TODO 6: Mostre a proporção (percentual) de cada valor
+    # Dica: print(df[coluna_target].value_counts(normalize=True))
     
     
-#     # TODO 6: Mostre a proporção (percentual) de cada valor
-#     # Dica: print(df[coluna_target].value_counts(normalize=True))
-    
-    
-#     print("-" * 30)
+    print("-" * 30)
 
 
 # Teste local (executar este arquivo diretamente)
