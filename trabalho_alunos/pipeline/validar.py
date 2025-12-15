@@ -93,7 +93,7 @@ def validar_dados(df):
 # Teste local
 if __name__ == "__main__":
     # Carregar dados para teste
-    df = pd.read_csv("data/clientes_campanha.csv")
+    df = pd.read_csv("../data/clientes_campanha.csv")
     
     # Tentar validar
     try:

@@ -18,7 +18,7 @@ def carregar_dados(caminho_arquivo):
     # TODO 1: Use pd.read_csv() para carregar o arquivo
     # Dica: df = pd.read_csv(caminho_arquivo)
     
-    df = pd.read_csv('../data/clientes_campanha.csv') # Substitua None pelo código correto
+    df = pd.read_csv(caminho_arquivo) # Substitua None pelo código correto
 
     return df
 
@@ -89,7 +89,7 @@ def verificar_target(df, coluna_target='respondeu_campanha'):
 
 # Teste local (executar este arquivo diretamente)
 if __name__ == "__main__":
-    df = carregar_dados("data/clientes_campanha.csv")
+    df = carregar_dados('../data/clientes_campanha.csv')
     if df is not None:
         explorar_dados(df)
         verificar_target(df)

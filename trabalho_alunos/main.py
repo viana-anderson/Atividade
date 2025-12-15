@@ -32,7 +32,7 @@ def executar_pipeline():
     # =========================================
     print("\n[ETAPA 1/4] Carregando dados...")
     
-    df = carregar_dados("data/clientes_campanha.csv")
+    df = carregar_dados('data/clientes_campanha.csv')
     
     if df is None:
         print("❌ ERRO: Dados não carregados. Complete TODO 1 em carregar.py")
